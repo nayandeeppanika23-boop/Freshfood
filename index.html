@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Éboné — Modern Haute Cuisine</title>
+  <meta name="description" content="Éboné — An ultra-premium fine-dining experience. Chef’s Story, Tasting Menu, Wine Pairings, Reservations, Gallery & Location." />
+
+  <!-- Serif display + neutral UI font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-ready">
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home" aria-current="page">Éboné</a>
+      <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Open menu</span>
+        <svg width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke-linecap="round"></path>
+        </svg>
+      </button>
+
+      <ul id="primary-navigation" class="nav-links" role="menubar">
+        <li role="none"><a role="menuitem" href="#chef">Chef’s Story</a></li>
+        <li role="none"><a role="menuitem" href="#menu">Tasting Menu</a></li>
+        <li role="none"><a role="menuitem" href="#wines">Wine Pairings</a></li>
+        <li role="none"><a role="menuitem" href="#reservations">Reservations</a></li>
+        <li role="none"><a role="menuitem" href="#gallery">Gallery</a></li>
+        <li role="none"><a role="menuitem" href="#location">Location</a></li>
+      </ul>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="hero-media" role="img" aria-label="Close-up cinematic photo of plated tasting course" style="background-image: url('https://images.unsplash.com/photo-1543352634-5a4d5f7fa4c0?q=80&w=2400&auto=format&fit=crop&cs=tinysrgb');"></div>
+      <div class="hero-overlay">
+        <div class="container hero-content">
+          <h1 class="display">Éboné</h1>
+          <p class="lead">A modern tasting experience in an intimate setting — black, gold & cinematic.</p>
+          <a class="btn btn-primary" href="#reservations">Reserve a Table</a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="chef" class="section container fade">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=1200&auto=format&fit=crop&cs=tinysrgb" alt="Chef portrait — cinematic lighting" />
+        </div>
+        <div class="split-content">
+          <h2 class="section-title">Chef’s Story</h2>
+          <p class="lead">Chef Adrien Morel crafts courses inspired by memory, terroir, and theater. Trained in Paris and Kyoto, Adrien blends classical technique with quiet audacity — serving seasonal tasting menus that unfold like acts.</p>
+          <p>Each menu is designed to be a deliberate progression: restrained, textural, and profoundly flavorful. Service is discreet; the theatre is the plate.</p>
+          <p class="muted">Private chef’s table and bespoke menus available by request.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section dark-bg fade">
+      <div class="container">
+        <h2 class="section-title">Tasting Menu</h2>
+        <p class="lead">A nightly tasting of 6–9 courses, composed with seasonal ingredients and a focus on contrast and balance.</p>
+
+        <div class="menu-grid">
+          <article class="menu-item">
+            <h3 class="item-title">Amuse — Winter Orchard</h3>
+            <p class="item-desc">Compressed apple, smoked whey, toasted sorrel.</p>
+          </article>
+
+          <article class="menu-item">
+            <h3 class="item-title">Sea — Charred Oyster</h3>
+            <p class="item-desc">Oyster, kelp butter, lemon ash.</p>
+          </article>
+
+          <article class="menu-item">
+            <h3 class="item-title">Land — Aged Beef</h3>
+            <p class="item-desc">Dry-aged beef, black garlic emulsion, charred shallot.</p>
+          </article>
+
+          <article class="menu-item">
+            <h3 class="item-title">Intermezzo — Yuzu & Sake</h3>
+            <p class="item-desc">Palate cleanser with yuzu cloud and cold-brewed sake.</p>
+          </article>
+
+          <article class="menu-item">
+            <h3 class="item-title">Dessert — Smoke & Honey</h3>
+            <p class="item-desc">Creme légère, heather honey, smoked salt brittle.</p>
+          </article>
+        </div>
+
+        <p class="muted">Menus change weekly. Vegetarian and dietary restrictions accommodated with advance notice.</p>
+      </div>
+    </section>
+
+    <section id="wines" class="section container fade">
+      <h2 class="section-title">Wine Pairings</h2>
+      <p class="lead">A curated list of rare & expressive bottles — guided pairings for each course by our sommelier.</p>
+
+      <div class="pairings">
+        <div class="pair">
+          <h4>Sparkling — Loire Vintage</h4>
+          <p class="item-desc">Crisp acidity to awaken the palate.</p>
+        </div>
+        <div class="pair">
+          <h4>White — Jura Savagnin</h4>
+          <p class="item-desc">Oxidative complexity to balance umami.</p>
+        </div>
+        <div class="pair">
+          <h4>Red — Nebbiolo Riserva</h4>
+          <p class="item-desc">Tannic backbone to pair with rich proteins.</p>
+        </div>
+        <div class="pair">
+          <h4>Dessert — Tokaji Aszú</h4>
+          <p class="item-desc">Lively acidity and honeyed finish.</p>
+        </div>
+      </div>
+
+      <p class="muted">Please ask about our cellar list for by-the-glass and full-bottle options.</p>
+    </section>
+
+    <section id="reservations" class="section dark-bg fade">
+      <div class="container">
+        <h2 class="section-title">Reservations</h2>
+        <p class="lead">We offer a single seating nightly to preserve the dining narrative. Reservations open 30 days in advance.</p>
+
+        <form id="reservation-form" class="form-grid" aria-label="Reservation form">
+          <label>
+            Name
+            <input type="text" name="name" required placeholder="Full name" />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="+1 555 555 0123" />
+          </label>
+
+          <label>
+            Date & Time
+            <input type="datetime-local" name="datetime" required />
+          </label>
+
+          <label>
+            Guests
+            <input type="number" min="1" max="12" name="guests" value="2" required />
+          </label>
+
+          <label class="full">
+            Requests / Dietary
+            <textarea name="notes" rows="3" placeholder="Allergies, celebrations, private dining requests"></textarea>
+          </label>
+
+          <div class="form-actions full">
+            <button type="submit" class="btn btn-primary">Request Reservation</button>
+            <p class="muted small">Requests are confirmed by phone. We will respond within 24 hours.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="gallery" class="section container fade">
+      <h2 class="section-title">Gallery</h2>
+      <p class="lead">Cinematic photography — the quiet theatre of our cuisine.</p>
+
+      <div class="gallery-grid" aria-live="polite">
+        <!-- Cinematic food photography: unsplash placeholders; replace with production assets -->
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2400&auto=format&fit=crop&cs=tinysrgb" aria-label="Open image: plated course 1">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop&cs=tinysrgb" alt="Plated course — deep shadows and warm highlights" />
+        </button>
+
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1543352634-5a4d5f7fa4c0?q=80&w=2400&auto=format&fit=crop&cs=tinysrgb" aria-label="Open image: plated course 2">
+          <img src="https://images.unsplash.com/photo-1543352634-5a4d5f7fa4c0?q=80&w=800&auto=format&fit=crop&cs=tinysrgb" alt="Close-up of rich sauce and micro herbs" />
+        </button>
+
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2400&auto=format&fit=crop&cs=tinysrgb" aria-label="Open image: plated course 3">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=800&auto=format&fit=crop&cs=tinysrgb" alt="Dessert with smoke and honey drizzle" />
+        </button>
+
+        <button class="gallery-item" data-full="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=2400&auto=format&fit=crop&cs=tinysrgb" aria-label="Open image: interior dining room">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop&cs=tinysrgb" alt="Dimly lit dining room with gold accents" />
+        </button>
+      </div>
+    </section>
+
+    <section id="location" class="section dark-bg fade">
+      <div class="container">
+        <h2 class="section-title">Location</h2>
+        <p class="lead">A discreet address in the heart of the city. Street parking and valet available.</p>
+
+        <div class="location-grid">
+          <div class="map">
+            <!-- Replace the src with your Google Maps embed or Mapbox iframe for production -->
+            <iframe title="Éboné location map" src="https://www.google.com/maps?q=New+York+City&output=embed" loading="lazy" aria-hidden="false"></iframe>
+          </div>
+
+          <div class="address">
+            <address>
+              Éboné<br/>
+              21 Sable Street<br/>
+              New York, NY 10012<br/>
+              <a href="tel:+15555550123">+1 (555) 555-0123</a><br/>
+              <a href="mailto:reservations@ebone-restaurant.example">reservations@ebone-restaurant.example</a>
+            </address>
+
+            <p class="muted small">Private dining and events available — inquire for bespoke tasting experiences.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer dark-bg">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand small">Éboné</p>
+        <p class="muted small">© <span id="year"></span> Éboné Restaurant. All rights reserved.</p>
+      </div>
+
+      <nav aria-label="Footer">
+        <ul class="footer-links">
+          <li><a href="#chef">Chef</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#wines">Wines</a></li>
+          <li><a href="#reservations">Reservations</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Lightbox template -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" aria-label="Close image">✕</button>
+    <img class="lightbox-img" alt="" />
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
